@@ -12,6 +12,10 @@ int main()
 
     for (int i = start; i <= end; i++)
     {
+        if (s2[i] == '\0')
+        {
+            break;
+        }
         printf("%c", s2[i]);
     }
 
